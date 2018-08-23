@@ -27,12 +27,12 @@
     7. Generate a secret key (for Django security): `python manage.py generatesecretkey`
     8. Create your database: `python manage.py migrate`
     9. Create your admin user: `python manage.py createsuperuser`
-    10. Open a second terminal window and run the following commands:
-    11. Change into your clone thwip directory: `cd ~/Documents/thwip`
-    9. Activate pipenv shell: `pipenv shell`
-    11. Start the redis server: `sudo systemctl start redis`
-    12. Start up celery for task management: `celery -A thwip worker --loglevel=info`
-    13. Keep redis & Celery running!
+2. Open a second terminal window and run the following commands:
+    1. Change into your clone thwip directory: `cd ~/Documents/thwip`
+    2. Activate pipenv shell: `pipenv shell`
+    3. Start the redis server: `sudo systemctl start redis`
+    4. Start up celery for task management: `celery -A thwip worker --loglevel=info`
+    5. Keep redis & Celery running!
 
 #### Get Running! ####
 
