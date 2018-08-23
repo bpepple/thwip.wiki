@@ -24,7 +24,7 @@
     4. Activate the pipenv shell: `pipenv shell`
     5. Install the thwip dependencies: `pipenv install --dev`
     6. Edit thwip/settings.py, and find the `DATABASES` section and edit the values for the `NAME`, `USER`, `PASSWORD`, with the information from when you set-up the postgresql database in Section 1.
-    7. Generate a secret key (for Django security): `python manage.py generatesecretkey`
+    7. Generate a secret key (for Django security) at [Django-Secret-Key](https://www.miniwebtool.com/django-secret-key-generator/), and add this value to your setting.py file.
     8. Create your database: `python manage.py migrate`
     9. Create your admin user: `python manage.py createsuperuser`
 2. Open a second terminal window and run the following commands:
