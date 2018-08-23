@@ -34,6 +34,13 @@
     4. Start up celery for task management: `celery -A thwip worker --loglevel=info`
     5. Keep redis & Celery running!
 
+#### Add Comic Vine api key & Comic Archives Directory ####
+1. Run the following commands in Terminal
+    1. Run the django interactive shell:`python manage.py shell`
+    2. From the django shell import the settings model: `from comics.models import Settings`
+    3. Create the settings in the db: ` Settings.objects.create(api_key=<your-api-key>,comics_directory=<your-comic-archives-directory>)`
+    4. Exit the shell: `exit`
+
 #### Get Running! ####
 
 1. Start your local server: `python manage.py runserver`
