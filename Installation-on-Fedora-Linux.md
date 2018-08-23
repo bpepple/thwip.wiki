@@ -45,5 +45,5 @@
 
 1. Start your local server: `python manage.py runserver`
     * For example: `python manage.py runserver`
-1. In your browser, go to `http://[YOUR IP ADDRESS]:8000`
-    * For example: `http://192.168.1.30:8000` 
+1. In your browser, go to `http://[YOUR IP ADDRESS]:8000/api/`
+    * For example: `http://192.168.1.30:8000/api/` 
