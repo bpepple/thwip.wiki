@@ -1,10 +1,10 @@
 # Welcome to the Thwip wiki!
 ## Goals
 * Get comic metadata from [Comic Vine](https://comicvine.gamespot.com/api/).
-* Provide REST api.
-* Read pages from comic archive (cbz), and expose them through the REST api to the frontend as a base64 image.
+* Provide REST API.
+* Read pages from comic archive (cbz), and expose them through the REST API to the front-end as a base64 image.
 ## Roadmap
-* Look into getting the story arc information from Comic Vine, and if they don't provide read-order adding that to our models.
+* Look into getting the story arc information from Comic Vine and if they don't provide reading-order, adding that to our models.
 ## Installation
 * If you want to hack on Thwip, here's some [[installation instructions|Installation-on-Fedora-Linux]].
 ## FAQ
