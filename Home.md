@@ -3,7 +3,7 @@
 * Get comic metadata from [Comic Vine](https://comicvine.gamespot.com/api/).
 * Provide REST api.
 ## Roadmap
-* Coming soon...
+* Look into getting the story arc information from Comic Vine, and if they don't provide read-order adding that to our models.
 ## Installation
 * If you want to hack on Thwip, here's some [[installation instructions|Installation-on-Fedora-Linux]].
 ## FAQ
