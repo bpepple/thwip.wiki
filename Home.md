@@ -2,7 +2,7 @@
 ## Goals
 * Get comic metadata from [Comic Vine](https://comicvine.gamespot.com/api/).
 * Provide REST api.
-* Read comic pages from archive, and expose them through the REST api to the frontend as a base64 image.
+* Read pages from comic archive (cbz), and expose them through the REST api to the frontend as a base64 image.
 ## Roadmap
 * Look into getting the story arc information from Comic Vine, and if they don't provide read-order adding that to our models.
 ## Installation
