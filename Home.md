@@ -4,7 +4,7 @@
 * Provide REST API.
 * Read pages from comic archive (cbz), and expose them through the REST API to the front-end as a base64 image.
 ## Roadmap
-* Look into getting the story arc information from Comic Vine and if they don't provide reading-order, adding that to our models.
+* ~~Look into getting the story arc information from Comic Vine and if they don't provide reading-order, adding that to our models.~~
 ## Installation
 * If you want to hack on Thwip, here's some [[installation instructions|Installation-on-Fedora-Linux]].
 ## FAQ
