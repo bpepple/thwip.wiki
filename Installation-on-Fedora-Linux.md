@@ -22,7 +22,7 @@
     2. Git clone the repo: `git clone git@github.com:bpepple/thwip.git`
     3. Change to the directory where you cloned Thwip. For example, if you want to install this in your Documents folder: `cd ~/Documents/thwip`
     4. Activate the pipenv shell: `pipenv shell`
-    5. Install the thwip dependencies: `pipenv install --dev`
+    5. Install the thwip dependencies: `pipenv install --dev`. **Note**: Refer to [this](http://initd.org/psycopg/docs/install.html#install-from-source) to install the prerequisites for psycopg2.
     6. Edit thwip/settings.py, and find the `DATABASES` section and edit the values for the `NAME`, `USER`, `PASSWORD`, with the information from when you set-up the postgresql database in Section 1.
     7. Generate a secret key (for Django security) at [Django-Secret-Key](https://www.miniwebtool.com/django-secret-key-generator/), and add this value to your setting.py file.
     8. Create your database: `python manage.py migrate`
